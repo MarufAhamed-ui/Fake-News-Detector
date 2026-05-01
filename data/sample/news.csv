@@ -1,0 +1,21 @@
+text,image_path,label
+City health department confirms new vaccination center opens after official review,data\sample\images\real_01.png,real
+University researchers publish peer reviewed study on clean water monitoring,data\sample\images\real_02.png,real
+Election commission releases verified turnout numbers from all districts,data\sample\images\real_03.png,real
+Hospital officials report improved emergency response after new ambulance funding,data\sample\images\real_04.png,real
+Weather agency issues verified rainfall forecast for coastal communities,data\sample\images\real_05.png,real
+Central bank announces interest rate decision after scheduled policy meeting,data\sample\images\real_06.png,real
+Education ministry publishes official exam schedule for public schools,data\sample\images\real_07.png,real
+Court releases public statement after final hearing in consumer protection case,data\sample\images\real_08.png,real
+Local council approves road repair plan following engineering assessment,data\sample\images\real_09.png,real
+Scientists confirm climate data update using satellite measurements,data\sample\images\real_10.png,real
+Shocking secret cure doctors do not want you to know goes viral online,data\sample\images\fake_01.png,fake
+Unverified post claims election machines changed thousands of votes overnight,data\sample\images\fake_02.png,fake
+Celebrity rumor spreads after edited image appears on social media,data\sample\images\fake_03.png,fake
+Viral message says drinking herbal mixture prevents all serious diseases,data\sample\images\fake_04.png,fake
+Anonymous account claims government will close all banks tomorrow,data\sample\images\fake_05.png,fake
+Fake screenshot says university cancelled exams with no official notice,data\sample\images\fake_06.png,fake
+Misleading post claims old flood photo shows current disaster scene,data\sample\images\fake_07.png,fake
+Conspiracy page says satellite image proves hidden city under the ocean,data\sample\images\fake_08.png,fake
+Viral article claims free money is available by sharing a private link,data\sample\images\fake_09.png,fake
+Edited image claims public leader attended event that never happened,data\sample\images\fake_10.png,fake
